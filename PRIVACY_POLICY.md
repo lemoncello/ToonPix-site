@@ -45,5 +45,5 @@ If this policy changes, the new version will be published on this page with an u
 
 ## 8. Contact
 
-If you have questions about this policy, open an issue at
-<https://github.com/lemoncello/ToonPix>.
+If you have questions about this policy, write to <mguadagnini@gmail.com> or use the
+contact form at <https://lemoncello.github.io/ToonPix-site/>.
