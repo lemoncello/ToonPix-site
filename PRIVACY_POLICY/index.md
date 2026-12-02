@@ -1,8 +1,8 @@
 # ToonPix — Privacy Policy
 
-**Last updated:** 2026-09-17
+**Last updated:** 2026-12-02
 
-ToonPix respects your privacy. This policy explains what data the app handles and how.
+ToonPix respects your privacy. This policy applies to ToonPix on Android, iPhone, and iPad. It explains what data the app handles and how.
 
 ## 1. Personal data
 
@@ -11,9 +11,9 @@ account, no analytics, no crash reporting, and no advertising in the app.
 
 ## 2. No network access
 
-ToonPix works completely **offline**. The app does not request the `INTERNET` permission, so
-it cannot send any information anywhere. Creating, editing, playing and exporting animations
-all happen on your device.
+ToonPix works **offline**. Creating, editing, playing and exporting animations all happen on
+your device. ToonPix does not send your projects or preferences to a ToonPix server. On Android,
+the app does not request the `INTERNET` permission.
 
 ## 3. Local data
 
@@ -31,9 +31,9 @@ that destination's own privacy practices apply from that point on.
 
 ## 5. Permissions
 
-ToonPix requests **no special permissions**. Picking an image (Photo Picker) or saving and
-sharing files (system file picker) uses Android's built-in system interfaces: you choose
-exactly what the app can access, and nothing else.
+ToonPix uses the system photo and file pickers to open the items you select. On Android,
+these are Android's built-in pickers. On iPhone and iPad, they are Apple's Photos and Files
+pickers. The app uses the system sharing interface when you choose to share an export.
 
 ## 6. Children's privacy
 
