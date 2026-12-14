@@ -4,9 +4,7 @@ title: ToonPix
 
 # ToonPix
 
-**ToonPix** is a free 2D animation app for Android: draw frame by frame with your finger or
-stylus and bring characters to life. Simple enough to start in minutes, with the tools you
-need to finish a real short.
+**ToonPix** is a free 2D animation app for Android, iPhone, and iPad. Draw frame by frame with your finger or stylus and bring your characters to life.
 
 ## Features
 
@@ -18,7 +16,8 @@ need to finish a real short.
 
 ## Availability
 
-Coming to **Google Play**.
+- [Get ToonPix on Google Play](https://play.google.com/store/apps/details?id=com.copix.toonpix.app) (Android)
+- [Get ToonPix on the App Store](https://apps.apple.com/app/id6839240520) (iPhone and iPad)
 
 ## Privacy
 
