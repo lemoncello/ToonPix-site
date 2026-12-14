@@ -17,7 +17,7 @@ title: ToonPix
 ## Availability
 
 - [Get ToonPix on Google Play](https://play.google.com/store/apps/details?id=com.copix.toonpix.app) (Android)
-- [Get ToonPix on the App Store](https://apps.apple.com/app/id6839240520) (iPhone and iPad)
+- [Get ToonPix on the App Store](https://apps.apple.com/us/app/toonpix-2d-animation/id6839240520) (iPhone and iPad)
 
 ## Privacy
 
